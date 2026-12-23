@@ -1,19 +1,19 @@
-English · [简体中文](https://github.com/OneMoreMap-Studio/.github/blob/main/profile/README_zh.md)
+[English](https://github.com/OneMoreMap-Studio/.github/blob/main/profile/README_en.md) · 简体中文
 
 # OneMoreMap Studio · 再开一图
 
-**One more map. One more night.**
+**说好最后一把，再开一图。**
 
-We grew up downloading custom Warcraft III RPG maps at internet cafés. Now we get to make our own.
+小时候，我们在网吧里下载别人做的《魔兽争霸 III》RPG 地图。长大后，我们终于能自己做了。
 
-We're a group of friends who want to bring that feeling back. Someone drops a link in the group chat, everyone jumps in, and the last game of the night turns into three more.
+我们是一群想把当年那份快乐找回来的朋友。希望以后只要往群里甩个链接，大家点开就能玩。说好了最后一把，回过神来又打了三把。
 
-## Our first map
+## 第一张图
 
-We're starting with a Three Kingdoms auto-battler. With one slot left in your army, do you recruit another copy of a unit to merge and upgrade it, or bring in a general who unlocks a faction bonus?
+我们打算从一款三国题材的自走棋做起。只剩一个人口，你会招个同兵种的小兵合成升星，还是上一名武将，凑齐势力羁绊？
 
-## One framework, many maps
+## 一套框架，更多地图
 
-We plan to turn the systems we reuse, from combat and abilities to event triggers, into an open-source framework for browser games and mini programs. That way, the next friend with an idea for a tower defense map or a creature-collecting RPG can jump straight into making it fun.
+我们计划把各张地图里反复用到的战斗、技能和事件触发系统，逐步做成一套面向 H5 和小程序的开源框架。下次谁想做塔防，或是做一张抓宠物、养宠物的 RPG 地图，就能直接从好玩的部分开始。
 
-*One group of friends. One engine. Countless maps.*
+*一群朋友，一套引擎，无数张地图。*
