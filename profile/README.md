@@ -1,19 +1,33 @@
-[English](https://github.com/OneMoreMap-Studio/.github/blob/main/profile/README_en.md) · 简体中文
+<p align="right"><strong>简体中文</strong> · <a href="https://github.com/OneMoreMap-Studio/.github/blob/main/profile/README_en.md">English</a></p>
 
-# OneMoreMap Studio · 再开一图
+![OneMoreMap Studio · 再开一图，流星划过城堡，湖畔的篝火还亮着](https://raw.githubusercontent.com/OneMoreMap-Studio/.github/main/profile/assets/one-more-map.gif)
 
-**说好最后一把，再开一图。**
+<h2 align="center">说好最后一把，再开一图。</h2>
 
-小时候，我们在网吧里下载别人做的《魔兽争霸 III》RPG 地图。长大后，我们终于能自己做了。
+<p align="center">
+  小时候，我们在网吧里下载别人做的《魔兽争霸 III》RPG 地图。<br>
+  长大后，我们终于能自己做了。
+</p>
 
-我们是一群想把当年那份快乐找回来的朋友。希望以后只要往群里甩个链接，大家点开就能玩。说好了最后一把，回过神来又打了三把。
+<p align="center">
+  我们想把开黑变得简单一点。往群里甩个链接，老朋友点开就能玩。<br>
+  至于几点下线，得看谁又说了句「再来一把」。
+</p>
 
-## 第一张图
+## 第一张图 · 三国自走棋
 
-我们打算从一款三国题材的自走棋做起。只剩一个人口，你会招个同兵种的小兵合成升星，还是上一名武将，凑齐势力羁绊？
+![三国自走棋概念动图，两军列阵，红蓝两将交锋](https://raw.githubusercontent.com/OneMoreMap-Studio/.github/main/profile/assets/first-battle.gif)
 
-## 一套框架，更多地图
+<p align="center"><sub>玩法概念图 · 筹备中</sub></p>
 
-我们计划把各张地图里反复用到的战斗、技能和事件触发系统，逐步做成一套面向 H5 和小程序的开源框架。下次谁想做塔防，或是做一张抓宠物、养宠物的 RPG 地图，就能直接从好玩的部分开始。
+**最后一个人口，留给谁？**
 
-*一群朋友，一套引擎，无数张地图。*
+再招一个同样的小兵，就能合成升星。可把这个位置留给新来的武将，刚好能凑齐势力羁绊。对面的前排已经换成了重甲兵，下一波就要开打了。
+
+我们想做一款有《战就战》节奏的三国自走棋。每波开战前，招兵、合成、调阵。开战后，两军自动交锋，看看刚才那手换人值不值。
+
+## 下一张图 · 交给朋友们
+
+下一张会是塔防，还是一张能抓宠物、养宠物的冒险地图？我们计划把每张图都要用的战斗、技能和事件触发系统做成一套开源框架，让朋友们能在同一套工具里做出不同的 **H5 游戏和小程序**。
+
+<p align="center"><strong>一群朋友，一套引擎，无数张地图。</strong></p>
